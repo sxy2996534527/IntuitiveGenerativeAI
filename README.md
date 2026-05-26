@@ -1,0 +1,2 @@
+# IntuitiveGenerativeAI
+learning ai intuitively
